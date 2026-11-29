@@ -29,23 +29,12 @@ def make_card():
     card = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(card)
 
-    # Logo
-    logo = Image.open(ROOT / "SP_Group_Logo.png").convert("RGBA")
-    lw = 760
-    logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
-    card.paste(logo, (110, 110), logo)
-    logo.save(DOCS / "logo.png")
-
-    # Tagline: left-aligned with the "SP" wordmark, just under the logo,
-    # ~1.3x the wordmark's width (as on the printed card).
-    scale = lw / 847                      # source logo is 847 px wide
-    text_x = 110 + round(330 * scale)     # "SP" starts ~330 px into the source logo
-    target_w = 1.3 * (820 - 330) * scale  # wordmark spans ~330..820 px in the source
-    tagline = "Empowering the Future of Energy"
-    size = 40
-    while d.textlength(tagline, font=font("seguisb.ttf", size + 1)) <= target_w:
-        size += 1
-    d.text((text_x, 110 + logo.height - 10), tagline, font=font("seguisb.ttf", size), fill=NAVY)
+    # Logo (includes the "Empowering the Future of Energy" tagline)
+    src = Image.open(ROOT / "SP_Group_Logo_with_string.png").convert("RGBA")
+    src.save(DOCS / "logo.png")
+    lw = 1080
+    logo = src.resize((lw, round(src.height * lw / src.width)), Image.LANCZOS)
+    card.paste(logo, (110, 100), logo)
 
     # Accent bar
     d.rectangle([0, H - 22, W, H], fill=TEAL)
