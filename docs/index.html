@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr LI Hongqun · SP Group</title>
+<meta name="description" content="Digital business card of Dr LI Hongqun, Senior Principal Engineer, SP Group-NTU Joint Lab">
+<meta property="og:title" content="Dr LI Hongqun 李宏群 博士">
+<meta property="og:description" content="Senior Principal Engineer · SP Group-NTU Joint Lab">
+<meta property="og:image" content="https://yeye-coder.github.io/business-card/LiHongqun_BusinessCard.png">
+<meta name="theme-color" content="#1d3461">
+<style>
+  :root {
+    --navy: #1d3461; --teal: #26a6aa; --text: #2d2d32; --muted: #6e737d;
+    --bg: #eef2f6; --card: #ffffff; --line: #e3e7ec;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial,
+                 "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; justify-content: center; padding: 24px 16px 40px;
+  }
+  main { width: 100%; max-width: 440px; }
+  .card {
+    background: var(--card); border-radius: 18px; overflow: hidden;
+    box-shadow: 0 10px 30px rgba(29, 52, 97, .12);
+  }
+  .head { padding: 28px 24px 20px; border-bottom: 4px solid var(--teal); }
+  .head img { width: 190px; max-width: 70%; display: block; }
+  .tagline { margin: 10px 0 0; color: var(--navy); font-weight: 600; font-size: 14px; }
+  .who { padding: 22px 24px 8px; }
+  h1 { margin: 0; color: var(--navy); font-size: 26px; line-height: 1.25; }
+  h1 span { font-size: 22px; white-space: nowrap; }
+  .role { margin: 8px 0 0; font-size: 16px; line-height: 1.5; }
+  ul { list-style: none; margin: 0; padding: 8px 12px 16px; }
+  li a {
+    display: flex; align-items: center; gap: 14px; padding: 12px;
+    color: var(--text); text-decoration: none; border-radius: 12px;
+  }
+  li a:active, li a:hover { background: var(--bg); }
+  .ic {
+    flex: none; width: 40px; height: 40px; border-radius: 50%;
+    background: #e6f5f5; color: var(--teal); display: grid; place-items: center;
+  }
+  .ic svg { width: 20px; height: 20px; }
+  .lbl { display: block; font-size: 12px; color: var(--muted); }
+  .val { display: block; font-size: 16px; word-break: break-all; }
+  .actions { display: grid; gap: 12px; margin-top: 20px; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 15px; border-radius: 12px; font-size: 16px; font-weight: 600;
+    text-decoration: none; border: 0; cursor: pointer; font-family: inherit;
+  }
+  .btn svg { width: 20px; height: 20px; }
+  .primary { background: var(--navy); color: #fff; }
+  .secondary { background: var(--card); color: var(--navy); border: 1.5px solid var(--navy); }
+  .preview { margin-top: 24px; text-align: center; }
+  .preview img { width: 100%; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  #toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+    background: var(--navy); color: #fff; padding: 10px 18px; border-radius: 999px;
+    font-size: 14px; opacity: 0; transition: opacity .3s; pointer-events: none;
+  }
+  #toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <div class="head">
+      <img src="logo.png" alt="SP Group">
+      <p class="tagline">Empowering the Future of Energy</p>
+    </div>
+    <div class="who">
+      <h1>Dr LI Hongqun <span>李宏群 博士</span></h1>
+      <p class="role">Senior Principal Engineer<br>SP Group-NTU Joint Lab</p>
+    </div>
+    <ul>
+      <li><a href="tel:+6591283720">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <span><span class="lbl">Mobile</span><span class="val">+65 9128 3720</span></span></a></li>
+      <li><a href="tel:+6569168409">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <span><span class="lbl">Direct</span><span class="val">+65 6916 8409</span></span></a></li>
+      <li><a href="mailto:lihq@spgroup.com.sg">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
+        <span><span class="lbl">Email</span><span class="val">lihq@spgroup.com.sg</span></span></a></li>
+      <li><a href="https://www.spgroup.com.sg" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+        <span><span class="lbl">Website</span><span class="val">spgroup.com.sg</span></span></a></li>
+    </ul>
+  </section>
+
+  <div class="actions">
+    <a class="btn primary" id="dl" href="LiHongqun_BusinessCard.png" download="LiHongqun_BusinessCard.png">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+      Download Name Card (PNG)</a>
+    <a class="btn secondary" href="contact.vcf" download="LiHongqun.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+      Save to Contacts</a>
+  </div>
+
+  <div class="preview">
+    <img src="LiHongqun_BusinessCard.png" alt="Name card of Dr LI Hongqun">
+    <p class="hint">Tip: you can also long-press the image to save it.</p>
+  </div>
+</main>
+<div id="toast">Saved to Downloads</div>
+<script>
+  // Fetch as a blob so the file downloads reliably on mobile browsers
+  document.getElementById('dl').addEventListener('click', async function (e) {
+    try {
+      e.preventDefault();
+      const res = await fetch(this.href);
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'LiHongqun_BusinessCard.png';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      const t = document.getElementById('toast');
+      t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2500);
+    } catch (err) {
+      window.location.href = this.href; // fallback: open the image
+    }
+  });
+</script>
+</body>
+</html>
