@@ -36,7 +36,16 @@ def make_card():
     card.paste(logo, (110, 110), logo)
     logo.save(DOCS / "logo.png")
 
-    d.text((120, 400), "Empowering the Future of Energy", font=font("seguisb.ttf", 46), fill=NAVY)
+    # Tagline: left-aligned with the "SP" wordmark, just under the logo,
+    # ~1.3x the wordmark's width (as on the printed card).
+    scale = lw / 847                      # source logo is 847 px wide
+    text_x = 110 + round(330 * scale)     # "SP" starts ~330 px into the source logo
+    target_w = 1.3 * (820 - 330) * scale  # wordmark spans ~330..820 px in the source
+    tagline = "Empowering the Future of Energy"
+    size = 40
+    while d.textlength(tagline, font=font("seguisb.ttf", size + 1)) <= target_w:
+        size += 1
+    d.text((text_x, 110 + logo.height - 10), tagline, font=font("seguisb.ttf", size), fill=NAVY)
 
     # Accent bar
     d.rectangle([0, H - 22, W, H], fill=TEAL)
